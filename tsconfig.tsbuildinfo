@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/constants.ts","./src/main.tsx","./src/types.ts","./src/components/filterbar.tsx","./src/components/header.tsx","./src/components/ideacard.tsx","./src/components/ideamodal.tsx","./src/components/newideamodal.tsx","./src/data/seedideas.ts","./src/utils/storage.ts"],"version":"5.9.3"}
